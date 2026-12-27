@@ -1,2 +1,5 @@
 .wdio/session/
 node_modules
+downloads
+allure-results
+wdio-logs
