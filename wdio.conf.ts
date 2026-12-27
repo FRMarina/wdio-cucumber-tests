@@ -1,3 +1,4 @@
+import path from "node:path";
 export const config: WebdriverIO.Config = {
   //
   // ====================
@@ -56,6 +57,15 @@ export const config: WebdriverIO.Config = {
   capabilities: [
     {
       browserName: "chrome",
+      "goog:chromeOptions": {
+        prefs: {
+          "download.default_directory": path.resolve(
+            import.meta.dirname,
+            "downloads",
+          ),
+          "download.prompt_for_download": false,
+        },
+      },
     },
   ],
 
